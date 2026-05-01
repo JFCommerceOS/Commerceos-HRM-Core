@@ -1,0 +1,16 @@
+{
+  "name": "commerceos-hrm-core",
+  "private": true,
+  "version": "0.0.0",
+  "packageManager": "pnpm@9.15.9",
+  "type": "module",
+  "scripts": {
+    "typecheck": "pnpm -r run typecheck",
+    "test": "pnpm -r run test --if-present",
+    "build": "pnpm --filter \"./apps/*\" run build --if-present",
+    "gen:schema": "pnpm --filter @commerceos-hrm/contracts run gen:schema --if-present"
+  },
+  "devDependencies": {
+    "typescript": "~5.9.3"
+  }
+}

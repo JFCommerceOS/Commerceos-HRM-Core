@@ -1,0 +1,14 @@
+{
+  "name": "@commerceos-hrm/contracts",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "main": "./src/index.ts",
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json",
+    "gen:schema": "node -e \"console.warn('gen:schema not wired yet')\""
+  },
+  "devDependencies": {
+    "typescript": "~5.9.3"
+  }
+}

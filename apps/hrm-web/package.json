@@ -1,0 +1,10 @@
+{
+  "name": "@commerceos-hrm/hrm-web",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "typecheck": "node -e \"console.log('hrm-web scaffold — implement UI')\"",
+    "build": "node -e \"console.log('hrm-web scaffold — implement build')\""
+  }
+}
